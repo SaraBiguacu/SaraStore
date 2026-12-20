@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-03T09:49:11-03:00",
+  "atualizadoEm": "2026-12-20T19:01:35-03:00",
   "categorias": [
     {
       "id": "camisetas",
@@ -511,6 +511,17 @@
       "miniatura": "img/produtos/ego-transformado-mw0o1gid-mw0o2g79-mini.webp",
       "visivel": true,
       "ordem": 230
+    },
+    {
+      "id": "oleo-ungido-mxwe4m0u",
+      "categoria": "outros",
+      "nome": "Óleo Ungido",
+      "descricao": "",
+      "precoCentavos": 1000,
+      "imagem": "img/produtos/oleo-ungido-mxwe4m0u-mxwe52a9.webp",
+      "miniatura": "img/produtos/oleo-ungido-mxwe4m0u-mxwe52a9-mini.webp",
+      "visivel": true,
+      "ordem": 50
     }
   ]
 }
