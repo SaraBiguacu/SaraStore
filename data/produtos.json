@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-20T19:01:35-03:00",
+  "atualizadoEm": "2026-12-29T23:56:19-03:00",
   "categorias": [
     {
       "id": "camisetas",
@@ -27,13 +27,14 @@
     {
       "id": "agenda-devocional-mv1kiu8j",
       "categoria": "outros",
-      "nome": "Agenda Devocional",
-      "descricao": "Agenda para organização pessoal com foco em oração, metas e leitura diária da Palavra.",
-      "precoCentavos": 4250,
-      "imagem": "img/produtos/agenda-devocional-mv1kiu8j-unsplash.webp",
-      "miniatura": "img/produtos/agenda-devocional-mv1kiu8j-unsplash-mini.webp",
-      "visivel": false,
-      "ordem": 30
+      "nome": "Devocional",
+      "descricao": "Devocional da Sara Nossa Terra",
+      "precoCentavos": 7000,
+      "imagem": "img/produtos/agenda-devocional-mv1kiu8j-my9jmr78.webp",
+      "miniatura": "img/produtos/agenda-devocional-mv1kiu8j-my9jmr78-mini.webp",
+      "visivel": true,
+      "ordem": 30,
+      "novidadeAte": "2027-01-28"
     },
     {
       "id": "minha-primeira-biblia-mved4xmd",
@@ -320,8 +321,8 @@
       "nome": "Bíblia Capa Mole",
       "descricao": "",
       "precoCentavos": 3500,
-      "imagem": "img/produtos/biblia-mvljqsm1-mw0nqejz.webp",
-      "miniatura": "img/produtos/biblia-mvljqsm1-mw0nqejz-mini.webp",
+      "imagem": "img/produtos/biblia-mvljqsm1-my9jmt0j.webp",
+      "miniatura": "img/produtos/biblia-mvljqsm1-my9jmt0j-mini.webp",
       "visivel": true,
       "ordem": 100
     },
@@ -507,8 +508,8 @@
       "nome": "Ego Transformado",
       "descricao": "",
       "precoCentavos": 1000,
-      "imagem": "img/produtos/ego-transformado-mw0o1gid-mw0o2g79.webp",
-      "miniatura": "img/produtos/ego-transformado-mw0o1gid-mw0o2g79-mini.webp",
+      "imagem": "img/produtos/ego-transformado-mw0o1gid-my9jmw5n.webp",
+      "miniatura": "img/produtos/ego-transformado-mw0o1gid-my9jmw5n-mini.webp",
       "visivel": true,
       "ordem": 230
     },
